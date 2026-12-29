@@ -1,0 +1,268 @@
+<resources>
+    <string name="app_name">FaaBox</string>
+    <string name="app_tagline">Your cinematic universe, locally crafted.</string>
+    <string name="developer_credit">Developed by Mr TK</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_my_list">My List</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Common actions -->
+    <string name="action_retry">Retry</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_see_all">See all</string>
+    <string name="action_back">Back</string>
+    <string name="action_share">Share</string>
+    <string name="action_play">Play</string>
+    <string name="action_details">Details</string>
+    <string name="action_add_to_list">My List</string>
+    <string name="action_in_list">Saved</string>
+    <string name="action_download">Download</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_reset_filters">Reset filters</string>
+    <string name="action_unlock">Unlock</string>
+
+    <!-- States -->
+    <string name="state_offline_banner">Offline mode — showing cached content</string>
+    <string name="state_error_generic">Unable to reach the server. Please try again.</string>
+    <string name="state_no_results">No matching titles found.</string>
+    <string name="state_empty_list">Your watchlist is empty. Explore titles in Discover to save them locally.</string>
+    <string name="state_empty_history">No watch history yet. Played titles will appear here locally.</string>
+    <string name="state_empty_search">Search movies, series, actors or directors.</string>
+    <string name="state_loading">Loading…</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title_1">Welcome to FaaBox</string>
+    <string name="onboard_body_1">A liquid-glass cinematic discovery app crafted for smooth browsing on every screen.</string>
+    <string name="onboard_title_2">Live Discovery &amp; Search</string>
+    <string name="onboard_body_2">Explore trending movies, series, ratings, cast profiles and instant search suggestions.</string>
+    <string name="onboard_title_3">Playback &amp; Offline Ready</string>
+    <string name="onboard_body_3">Native Media3 playback and offline downloads arrive in Part 2 once direct media delivery is verified.</string>
+    <string name="onboard_title_4">Private Local Profile</string>
+    <string name="onboard_body_4">No login, no cloud tracking. Your list, theme, language and PIN lock stay strictly on your device.</string>
+    <string name="onboard_choose_language">Choose App Language</string>
+    <string name="onboard_choose_theme">Choose Your Theme</string>
+
+    <!-- Home -->
+    <string name="home_search_hint">Search movies &amp; series…</string>
+    <string name="home_trending_now">Trending Now</string>
+    <string name="home_featured_picks">Featured Picks</string>
+    <string name="home_hot_movies">Popular Movies</string>
+    <string name="home_top_series">Series Spotlight</string>
+    <string name="home_fresh_releases">Fresh Releases</string>
+    <string name="home_more_to_explore">More to Explore</string>
+    <string name="home_hot_searches">Hot Searches</string>
+    <string name="home_greeting_default">Hello, %1$s</string>
+    <string name="home_all_chip">All</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Discover</string>
+    <string name="discover_genre">Genre</string>
+    <string name="discover_country">Country</string>
+    <string name="discover_year">Year</string>
+    <string name="discover_sort">Sort</string>
+    <string name="discover_any">Any</string>
+    <string name="discover_results_count">%1$d results</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_recent">Recent Searches</string>
+    <string name="search_suggestions">Suggestions</string>
+    <string name="search_clear_history_title">Clear search history?</string>
+    <string name="search_clear_history_body">This removes all saved search queries from this device.</string>
+
+    <!-- Details -->
+    <string name="details_synopsis">Synopsis</string>
+    <string name="details_cast_crew">Cast &amp; Crew</string>
+    <string name="details_seasons">Seasons &amp; Episodes</string>
+    <string name="details_season_label">Season %1$d</string>
+    <string name="details_episode_label">E%1$d</string>
+    <string name="details_related">Related Titles</string>
+    <string name="details_subtitles">Subtitles</string>
+    <string name="details_audio_dubs">Audio / Versions</string>
+    <string name="details_stream_check">Stream Verification</string>
+    <string name="details_part2_playback">Native player launches in Part 2. The API currently returns a preview/player page rather than verified direct stream delivery.</string>
+    <string name="details_part2_download">Direct offline file downloads are disabled until verified permitted media delivery is enabled in Part 2.</string>
+    <string name="details_no_resource">No stream resource reported by the server for this title.</string>
+    <string name="details_stream_available">Stream route found (%1$s). Full native Media3 playback arrives in Part 2.</string>
+    <string name="details_vip_locked">Marked VIP-locked by upstream API.</string>
+    <string name="details_staff_bio">About</string>
+    <string name="details_staff_works">Known For</string>
+
+    <!-- My List -->
+    <string name="mylist_title">My List</string>
+    <string name="mylist_sort_recent">Recently Added</string>
+    <string name="mylist_sort_title">Title A–Z</string>
+    <string name="mylist_explore_cta">Explore Discover</string>
+
+    <!-- Downloads -->
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_tab_active">Active</string>
+    <string name="downloads_tab_completed">Completed</string>
+    <string name="downloads_tab_local">Local Files</string>
+    <string name="downloads_part2_notice_title">Downloads arrive in Part 2</string>
+    <string name="downloads_part2_notice_body">Online downloads are disabled until direct, permitted media delivery is verified from the backend. No fake progress or simulated downloads are shown.</string>
+    <string name="downloads_empty_active">No active downloads.</string>
+    <string name="downloads_empty_completed">No completed downloads yet.</string>
+    <string name="downloads_empty_local">No local media files saved in app storage.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_local_badge">Local Profile Only</string>
+    <string name="profile_edit_name">Edit Display Name</string>
+    <string name="profile_change_photo">Change Avatar</string>
+    <string name="profile_section_activity">My Activity</string>
+    <string name="profile_watch_history">Watch History</string>
+    <string name="profile_continue_watching">Continue Watching</string>
+    <string name="profile_my_downloads">My Downloads</string>
+    <string name="profile_my_list">My List</string>
+    <string name="profile_section_app">App &amp; Support</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_security">Security &amp; PIN Lock</string>
+    <string name="profile_how_to_use">How to Use</string>
+    <string name="profile_about">About FaaBox</string>
+    <string name="profile_help">Help &amp; Server Status</string>
+    <string name="profile_stat_saved">Saved</string>
+    <string name="profile_stat_history">History</string>
+    <string name="profile_stat_downloads">Downloads</string>
+
+    <!-- History -->
+    <string name="history_title">Watch History</string>
+    <string name="history_clear_title">Clear watch history?</string>
+    <string name="history_clear_body">All local playback history and resume entries will be deleted.</string>
+    <string name="history_completed">Completed</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_preset">Theme Preset</string>
+    <string name="settings_custom_accent">Custom Accent Color</string>
+    <string name="settings_use_custom_accent">Use custom accent</string>
+    <string name="settings_reduced_effects">Reduced visual effects</string>
+    <string name="settings_reduced_effects_desc">Minimizes shadows and glass gradients for older devices</string>
+    <string name="settings_animations">Animations</string>
+    <string name="settings_anim_master">Enable animations</string>
+    <string name="settings_anim_transitions">Screen transitions</string>
+    <string name="settings_anim_cards">Card &amp; button effects</string>
+    <string name="settings_anim_popups">Popup &amp; sheet animations</string>
+    <string name="settings_anim_banner">Hero banner motion</string>
+    <string name="settings_anim_shimmer">Loading shimmer</string>
+    <string name="settings_anim_parallax">Background &amp; parallax</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_bn">বাংলা (Bangla)</string>
+    <string name="settings_playback">Playback (Part 2 ready)</string>
+    <string name="settings_quality_pref">Preferred quality</string>
+    <string name="settings_autoplay_next">Autoplay next episode</string>
+    <string name="settings_subtitles_enabled">Show subtitles by default</string>
+    <string name="settings_downloads_section">Downloads (Part 2 ready)</string>
+    <string name="settings_wifi_only">Download on Wi-Fi only</string>
+    <string name="settings_max_concurrent">Concurrent downloads</string>
+    <string name="settings_storage">Storage &amp; Privacy</string>
+    <string name="settings_cache_usage">Image &amp; response cache</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_cache_cleared">Cache cleared</string>
+    <string name="settings_clear_search">Clear search history</string>
+    <string name="settings_clear_watch">Clear watch history</string>
+    <string name="settings_security_shortcut">Security &amp; App Lock</string>
+    <string name="settings_about_shortcut">About &amp; Open-source</string>
+
+    <!-- Security -->
+    <string name="security_title">Security</string>
+    <string name="security_pin_toggle">Enable PIN App Lock</string>
+    <string name="security_pin_desc">Protect FaaBox on this device with a local 4-digit PIN (salted SHA-256 hash).</string>
+    <string name="security_set_pin">Set 4-digit PIN</string>
+    <string name="security_change_pin">Change PIN</string>
+    <string name="security_remove_pin">Remove PIN</string>
+    <string name="security_enter_pin">Enter your 4-digit PIN</string>
+    <string name="security_confirm_pin">Confirm your 4-digit PIN</string>
+    <string name="security_pin_mismatch">PINs do not match. Try again.</string>
+    <string name="security_wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="security_pin_saved">PIN lock updated.</string>
+    <string name="security_pin_removed">PIN lock removed.</string>
+    <string name="security_lock_title">FaaBox is Locked</string>
+    <string name="security_local_note">Your PIN hash is stored only inside local DataStore. No servers or accounts are involved.</string>
+
+    <!-- Help & About -->
+    <string name="help_title">Help &amp; Server Status</string>
+    <string name="help_server_status">Live API Health Check</string>
+    <string name="help_server_checking">Checking backend…</string>
+    <string name="help_server_online">Online (HTTP 200)</string>
+    <string name="help_server_offline">Unreachable / Timeout</string>
+    <string name="help_check_now">Check again</string>
+    <string name="help_howto_title">How to Use FaaBox</string>
+    <string name="help_howto_1">Use Home to explore live trending carousels and featured titles pulled directly from the verified API.</string>
+    <string name="help_howto_2">Use Discover to filter by Genre, Country, Year, and Sort order with real pagination.</string>
+    <string name="help_howto_3">Tap any poster to inspect synopsis, cast &amp; crew, seasons, related titles, and live stream verification.</string>
+    <string name="help_howto_4">Save favorites in My List and customize themes, Bangla/English language, animations, and PIN lock in Profile.</string>
+    <string name="help_troubleshoot_title">Troubleshooting</string>
+    <string name="help_troubleshoot_body">If titles do not load, verify your internet connection, tap Check again above, or clear cache in Settings. When offline, FaaBox serves cached home sections automatically.</string>
+    <string name="about_title">About FaaBox</string>
+    <string name="about_version_label">Version %1$s</string>
+    <string name="about_backend_label">API Endpoint</string>
+    <string name="about_architecture">Clean Architecture · MVVM · Jetpack Compose · Material 3 · Room · DataStore · Retrofit · Coil</string>
+    <string name="about_disclaimer">FaaBox does not ship mock catalogs or cloud accounts. Only API capabilities verified against the live backend are enabled.</string>
+    <string name="about_licenses">Open-Source Libraries</string>
+
+    <!-- Part 2: Player -->
+    <string name="player_settings">Player Settings</string>
+    <string name="player_speed">Playback Speed</string>
+    <string name="player_tracks">Audio &amp; Subtitles</string>
+    <string name="player_no_subtitles">No embedded subtitles in this source</string>
+    <string name="player_import_subtitle">Import external subtitle (.srt / .vtt)</string>
+    <string name="player_subtitle_size">Subtitle Size</string>
+    <string name="player_locked">Screen locked — tap to unlock</string>
+    <string name="player_pip">Picture-in-Picture</string>
+    <string name="player_error_title">Playback source error</string>
+    <string name="player_preview_notice">Streaming verified MP4 from /api/media (backend currently serves a preview clip)</string>
+    <string name="player_auto_next">Next Episode</string>
+    <string name="player_fullscreen">Toggle Fullscreen</string>
+    <string name="player_resume_badge">Resuming from %1$s</string>
+    <string name="player_brightness">Brightness</string>
+    <string name="player_volume">Volume</string>
+
+    <!-- Part 2: Downloads & File Manager -->
+    <string name="download_status_queued">Queued</string>
+    <string name="download_status_preparing">Preparing…</string>
+    <string name="download_status_downloading">Downloading</string>
+    <string name="download_status_paused">Paused</string>
+    <string name="download_status_completed">Completed</string>
+    <string name="download_status_failed">Failed</string>
+    <string name="download_status_cancelled">Cancelled</string>
+    <string name="download_action_pause">Pause</string>
+    <string name="download_action_resume">Resume</string>
+    <string name="download_action_delete">Delete file</string>
+    <string name="download_sort_date">Date</string>
+    <string name="download_sort_name">Name</string>
+    <string name="download_sort_size">Size</string>
+    <string name="download_started">Download queued</string>
+    <string name="download_duplicate">Already saved in Downloads</string>
+    <string name="download_api_note">Direct MP4 saved from verified /api/media (Range/206 supported). Note: /api/download currently returns 503 on backend.</string>
+    <string name="download_search_local">Filter downloaded files…</string>
+
+    <!-- Part 2: Permissions & Biometric -->
+    <string name="perm_notif_title">Download Progress Notifications</string>
+    <string name="perm_notif_body">Allow notifications to track active download progress and completion alerts. Downloads still run if you decline.</string>
+    <string name="perm_allow">Allow</string>
+    <string name="perm_not_now">Not now</string>
+    <string name="perm_denied_note">Notification permission denied — downloads run silently.</string>
+    <string name="security_biometric_button">Unlock with Biometrics</string>
+    <string name="help_copy_diagnostics">Copy Sanitized Diagnostics</string>
+    <string name="help_diagnostics_copied">Diagnostics copied to clipboard</string>
+
+    <!-- Accessibility -->
+    <string name="cd_poster">Poster for %1$s</string>
+    <string name="cd_avatar">Profile avatar</string>
+    <string name="cd_search_icon">Search</string>
+    <string name="cd_close">Close</string>
+</resources>

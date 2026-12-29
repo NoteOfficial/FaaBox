@@ -1,0 +1,268 @@
+<resources>
+    <string name="app_name">FaaBox</string>
+    <string name="app_tagline">আপনার সিনেম্যাটিক জগৎ, সম্পূর্ণ আপনার ডিভাইসে।</string>
+    <string name="developer_credit">ডেভেলপার: Mr TK</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_discover">ডিসকভার</string>
+    <string name="nav_my_list">আমার তালিকা</string>
+    <string name="nav_downloads">ডাউনলোড</string>
+    <string name="nav_profile">প্রোফাইল</string>
+
+    <!-- Common actions -->
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+    <string name="action_clear">মুছুন</string>
+    <string name="action_clear_all">সব মুছুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_skip">এড়িয়ে যান</string>
+    <string name="action_next">পরবর্তী</string>
+    <string name="action_get_started">শুরু করুন</string>
+    <string name="action_see_all">সব দেখুন</string>
+    <string name="action_back">ফিরে যান</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="action_play">প্লে</string>
+    <string name="action_details">বিস্তারিত</string>
+    <string name="action_add_to_list">তালিকায় রাখুন</string>
+    <string name="action_in_list">সংরক্ষিত</string>
+    <string name="action_download">ডাউনলোড</string>
+    <string name="action_remove">সরিয়ে ফেলুন</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_reset_filters">ফিল্টার রিসেট</string>
+    <string name="action_unlock">আনলক</string>
+
+    <!-- States -->
+    <string name="state_offline_banner">অফলাইন মোড — ক্যাশ করা কনটেন্ট দেখানো হচ্ছে</string>
+    <string name="state_error_generic">সার্ভারের সাথে সংযোগ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="state_no_results">কোনো মিল পাওয়া যায়নি।</string>
+    <string name="state_empty_list">আপনার তালিকা খালি। ডিসকভার থেকে মুভি বা সিরিজ সেভ করুন।</string>
+    <string name="state_empty_history">এখনো কোনো দেখার ইতিহাস নেই।</string>
+    <string name="state_empty_search">মুভি, সিরিজ, অভিনেতা বা পরিচালক খুঁজুন।</string>
+    <string name="state_loading">লোড হচ্ছে…</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title_1">FaaBox-এ স্বাগতম</string>
+    <string name="onboard_body_1">লিকুইড-গ্লাস ও সফট থ্রিডি ডিজাইনে তৈরি মসৃণ সিনেম্যাটিক অভিজ্ঞতা।</string>
+    <string name="onboard_title_2">লাইভ ডিসকভারি ও সার্চ</string>
+    <string name="onboard_body_2">ট্রেন্ডিং মুভি, সিরিজ, রেটিং, কাস্ট প্রোফাইল ও তাৎক্ষণিক সার্চ সাজেশন দেখুন।</string>
+    <string name="onboard_title_3">প্লেব্যাক ও অফলাইন প্রস্তুতি</string>
+    <string name="onboard_body_3">সরাসরি মিডিয়া ডেলিভারি যাচাই হওয়ার পর পার্ট ২-এ নেটিভ Media3 প্লেয়ার ও ডাউনলোড চালু হবে।</string>
+    <string name="onboard_title_4">ব্যক্তিগত লোকাল প্রোফাইল</string>
+    <string name="onboard_body_4">কোনো লগইন বা ক্লাউড সিঙ্ক নেই। আপনার তালিকা, থিম, ভাষা ও পিন লক শুধু আপনার ফোনেই থাকে।</string>
+    <string name="onboard_choose_language">অ্যাপের ভাষা নির্বাচন করুন</string>
+    <string name="onboard_choose_theme">পছন্দের থিম নির্বাচন করুন</string>
+
+    <!-- Home -->
+    <string name="home_search_hint">মুভি ও সিরিজ খুঁজুন…</string>
+    <string name="home_trending_now">এখন ট্রেন্ডিং</string>
+    <string name="home_featured_picks">বিশেষ পছন্দ</string>
+    <string name="home_hot_movies">জনপ্রিয় মুভি</string>
+    <string name="home_top_series">সিরিজ স্পটলাইট</string>
+    <string name="home_fresh_releases">নতুন রিলিজ</string>
+    <string name="home_more_to_explore">আরও দেখুন</string>
+    <string name="home_hot_searches">হট সার্চ</string>
+    <string name="home_greeting_default">হ্যালো, %1$s</string>
+    <string name="home_all_chip">সব</string>
+
+    <!-- Discover -->
+    <string name="discover_title">ডিসকভার</string>
+    <string name="discover_genre">জনরা</string>
+    <string name="discover_country">দেশ</string>
+    <string name="discover_year">সাল</string>
+    <string name="discover_sort">সাজান</string>
+    <string name="discover_any">যেকোনো</string>
+    <string name="discover_results_count">%1$dটি ফলাফল</string>
+
+    <!-- Search -->
+    <string name="search_title">সার্চ</string>
+    <string name="search_recent">সাম্প্রতিক সার্চ</string>
+    <string name="search_suggestions">সাজেশন</string>
+    <string name="search_clear_history_title">সার্চ ইতিহাস মুছে ফেলবেন?</string>
+    <string name="search_clear_history_body">এই ডিভাইস থেকে সংরক্ষিত সব সার্চ মুছে যাবে।</string>
+
+    <!-- Details -->
+    <string name="details_synopsis">সারসংক্ষেপ</string>
+    <string name="details_cast_crew">কাস্ট ও ক্রু</string>
+    <string name="details_seasons">সিজন ও পর্ব</string>
+    <string name="details_season_label">সিজন %1$d</string>
+    <string name="details_episode_label">পর্ব %1$d</string>
+    <string name="details_related">সম্পর্কিত কনটেন্ট</string>
+    <string name="details_subtitles">সাবটাইটেল</string>
+    <string name="details_audio_dubs">অডিও / সংস্করণ</string>
+    <string name="details_stream_check">স্ট্রিম যাচাই</string>
+    <string name="details_part2_playback">নেটিভ প্লেয়ার পার্ট ২-এ যুক্ত হবে। API বর্তমানে সরাসরি মিডিয়ার বদলে প্রিভিউ/প্লেয়ার পেজ দিচ্ছে।</string>
+    <string name="details_part2_download">অনুমোদিত সরাসরি ডাউনলোড যাচাই না হওয়া পর্যন্ত অফলাইন ডাউনলোড বন্ধ রাখা হয়েছে।</string>
+    <string name="details_no_resource">এই কনটেন্টের জন্য সার্ভারে কোনো স্ট্রিম রিসোর্স পাওয়া যায়নি।</string>
+    <string name="details_stream_available">স্ট্রিম রুট পাওয়া গেছে (%1$s)। পূর্ণ নেটিভ Media3 প্লেব্যাক পার্ট ২-এ আসবে।</string>
+    <string name="details_vip_locked">API অনুযায়ী এটি VIP-লক করা।</string>
+    <string name="details_staff_bio">পরিচিতি</string>
+    <string name="details_staff_works">অন্যান্য কাজ</string>
+
+    <!-- My List -->
+    <string name="mylist_title">আমার তালিকা</string>
+    <string name="mylist_sort_recent">সাম্প্রতিক সংযোজন</string>
+    <string name="mylist_sort_title">শিরোনাম (A–Z)</string>
+    <string name="mylist_explore_cta">ডিসকভারে যান</string>
+
+    <!-- Downloads -->
+    <string name="downloads_title">ডাউনলোড</string>
+    <string name="downloads_tab_active">চলমান</string>
+    <string name="downloads_tab_completed">সম্পন্ন</string>
+    <string name="downloads_tab_local">লোকাল ফাইল</string>
+    <string name="downloads_part2_notice_title">ডাউনলোড পার্ট ২-এ যুক্ত হবে</string>
+    <string name="downloads_part2_notice_body">সরাসরি ও অনুমোদিত মিডিয়া ডেলিভারি যাচাই না হওয়া পর্যন্ত ডাউনলোড বন্ধ আছে। কোনো ভুয়া প্রগ্রেস দেখানো হচ্ছে না।</string>
+    <string name="downloads_empty_active">কোনো চলমান ডাউনলোড নেই।</string>
+    <string name="downloads_empty_completed">কোনো সম্পন্ন ডাউনলোড নেই।</string>
+    <string name="downloads_empty_local">অ্যাপ স্টোরেজে কোনো লোকাল মিডিয়া ফাইল নেই।</string>
+
+    <!-- Profile -->
+    <string name="profile_title">প্রোফাইল</string>
+    <string name="profile_local_badge">শুধু লোকাল প্রোফাইল</string>
+    <string name="profile_edit_name">নাম পরিবর্তন</string>
+    <string name="profile_change_photo">ছবি পরিবর্তন</string>
+    <string name="profile_section_activity">আমার কার্যক্রম</string>
+    <string name="profile_watch_history">দেখার ইতিহাস</string>
+    <string name="profile_continue_watching">দেখা চালিয়ে যান</string>
+    <string name="profile_my_downloads">আমার ডাউনলোড</string>
+    <string name="profile_my_list">আমার তালিকা</string>
+    <string name="profile_section_app">অ্যাপ ও সহায়তা</string>
+    <string name="profile_settings">সেটিংস</string>
+    <string name="profile_security">সিকিউরিটি ও পিন লক</string>
+    <string name="profile_how_to_use">ব্যবহারের নিয়ম</string>
+    <string name="profile_about">FaaBox সম্পর্কে</string>
+    <string name="profile_help">সহায়তা ও সার্ভার স্ট্যাটাস</string>
+    <string name="profile_stat_saved">সংরক্ষিত</string>
+    <string name="profile_stat_history">ইতিহাস</string>
+    <string name="profile_stat_downloads">ডাউনলোড</string>
+
+    <!-- History -->
+    <string name="history_title">দেখার ইতিহাস</string>
+    <string name="history_clear_title">দেখার ইতিহাস মুছে ফেলবেন?</string>
+    <string name="history_clear_body">সব লোকাল দেখার ইতিহাস মুছে ফেলা হবে।</string>
+    <string name="history_completed">সম্পন্ন</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_appearance">থিম ও চেহারা</string>
+    <string name="settings_theme_preset">থিম প্রিসেট</string>
+    <string name="settings_custom_accent">কাস্টম অ্যাকসেন্ট রঙ</string>
+    <string name="settings_use_custom_accent">কাস্টম অ্যাকসেন্ট ব্যবহার করুন</string>
+    <string name="settings_reduced_effects">কম ভিজ্যুয়াল ইফেক্ট</string>
+    <string name="settings_reduced_effects_desc">পুরোনো ডিভাইসে দ্রুত পারফরম্যান্সের জন্য শ্যাডো ও গ্লাস ইফেক্ট কমায়</string>
+    <string name="settings_animations">অ্যানিমেশন</string>
+    <string name="settings_anim_master">অ্যানিমেশন চালু রাখুন</string>
+    <string name="settings_anim_transitions">স্ক্রিন ট্রানজিশন</string>
+    <string name="settings_anim_cards">কার্ড ও বাটন ইফেক্ট</string>
+    <string name="settings_anim_popups">পপআপ ও শিট অ্যানিমেশন</string>
+    <string name="settings_anim_banner">হিরো ব্যানার মোশন</string>
+    <string name="settings_anim_shimmer">লোডিং শিমার</string>
+    <string name="settings_anim_parallax">ব্যাকগ্রাউন্ড ও প্যারালাক্স</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_bn">বাংলা</string>
+    <string name="settings_playback">প্লেব্যাক (পার্ট ২ প্রস্তুত)</string>
+    <string name="settings_quality_pref">পছন্দের কোয়ালিটি</string>
+    <string name="settings_autoplay_next">পরবর্তী পর্ব অটোপ্লে</string>
+    <string name="settings_subtitles_enabled">ডিফল্ট সাবটাইটেল দেখান</string>
+    <string name="settings_downloads_section">ডাউনলোড (পার্ট ২ প্রস্তুত)</string>
+    <string name="settings_wifi_only">শুধু Wi-Fi-তে ডাউনলোড</string>
+    <string name="settings_max_concurrent">একসাথে ডাউনলোড সংখ্যা</string>
+    <string name="settings_storage">স্টোরেজ ও প্রাইভেসি</string>
+    <string name="settings_cache_usage">ইমেজ ও ডেটা ক্যাশ</string>
+    <string name="settings_clear_cache">ক্যাশ মুছুন</string>
+    <string name="settings_cache_cleared">ক্যাশ মুছে ফেলা হয়েছে</string>
+    <string name="settings_clear_search">সার্চ ইতিহাস মুছুন</string>
+    <string name="settings_clear_watch">দেখার ইতিহাস মুছুন</string>
+    <string name="settings_security_shortcut">সিকিউরিটি ও অ্যাপ লক</string>
+    <string name="settings_about_shortcut">অ্যাপ সম্পর্কে ও লাইসেন্স</string>
+
+    <!-- Security -->
+    <string name="security_title">সিকিউরিটি</string>
+    <string name="security_pin_toggle">পিন অ্যাপ লক চালু করুন</string>
+    <string name="security_pin_desc">লোকাল ৪ সংখ্যার পিন (salted SHA-256) দিয়ে FaaBox সুরক্ষিত রাখুন।</string>
+    <string name="security_set_pin">৪ সংখ্যার পিন সেট করুন</string>
+    <string name="security_change_pin">পিন পরিবর্তন করুন</string>
+    <string name="security_remove_pin">পিন মুছে ফেলুন</string>
+    <string name="security_enter_pin">আপনার ৪ সংখ্যার পিন দিন</string>
+    <string name="security_confirm_pin">পিনটি পুনরায় দিন</string>
+    <string name="security_pin_mismatch">পিন মিলেনি। আবার চেষ্টা করুন।</string>
+    <string name="security_wrong_pin">ভুল পিন। আবার চেষ্টা করুন।</string>
+    <string name="security_pin_saved">পিন লক আপডেট হয়েছে।</string>
+    <string name="security_pin_removed">পিন লক বন্ধ করা হয়েছে।</string>
+    <string name="security_lock_title">FaaBox লক করা আছে</string>
+    <string name="security_local_note">আপনার পিনের হ্যাশ শুধু এই ডিভাইসের লোকাল DataStore-এ থাকে। কোনো সার্ভারে পাঠানো হয় না।</string>
+
+    <!-- Help & About -->
+    <string name="help_title">সহায়তা ও সার্ভার স্ট্যাটাস</string>
+    <string name="help_server_status">লাইভ API হেলথ চেক</string>
+    <string name="help_server_checking">সার্ভার যাচাই হচ্ছে…</string>
+    <string name="help_server_online">অনলাইন (HTTP 200)</string>
+    <string name="help_server_offline">পৌঁছানো যায়নি / টাইমআউট</string>
+    <string name="help_check_now">আবার যাচাই করুন</string>
+    <string name="help_howto_title">FaaBox কীভাবে ব্যবহার করবেন</string>
+    <string name="help_howto_1">হোম থেকে সরাসরি লাইভ API-এর ট্রেন্ডিং ও ফিচার্ড কনটেন্ট ব্রাউজ করুন।</string>
+    <string name="help_howto_2">ডিসকভারে জনরা, দেশ, সাল ও সর্ট ফিল্টার দিয়ে আসল পেজিনেশনসহ খুঁজুন।</string>
+    <string name="help_howto_3">যেকোনো পোস্টারে ট্যাপ করে সারসংক্ষেপ, কাস্ট, সিজন, সম্পর্কিত কনটেন্ট ও স্ট্রিম স্ট্যাটাস দেখুন।</string>
+    <string name="help_howto_4">আমার তালিকায় পছন্দের কনটেন্ট সেভ করুন এবং প্রোফাইল থেকে থিম, বাংলা/ইংরেজি ভাষা ও পিন লক সেট করুন।</string>
+    <string name="help_troubleshoot_title">সমস্যা সমাধান</string>
+    <string name="help_troubleshoot_body">কনটেন্ট লোড না হলে ইন্টারনেট সংযোগ পরীক্ষা করুন, উপরের বাটনে চেপে স্ট্যাটাস দেখুন অথবা সেটিংস থেকে ক্যাশ মুছে ফেলুন।</string>
+    <string name="about_title">FaaBox সম্পর্কে</string>
+    <string name="about_version_label">ভার্সন %1$s</string>
+    <string name="about_backend_label">API ঠিকানা</string>
+    <string name="about_architecture">Clean Architecture · MVVM · Jetpack Compose · Material 3 · Room · DataStore · Retrofit · Coil</string>
+    <string name="about_disclaimer">FaaBox-এ কোনো ভুয়া ক্যাটালগ বা ক্লাউড অ্যাকাউন্ট নেই। শুধু যাচাইকৃত API ফিচারগুলো চালু আছে।</string>
+    <string name="about_licenses">ওপেন-সোর্স লাইব্রেরি</string>
+
+    <!-- Part 2: Player -->
+    <string name="player_settings">প্লেয়ার সেটিংস</string>
+    <string name="player_speed">প্লেব্যাক স্পিড</string>
+    <string name="player_tracks">অডিও ও সাবটাইটেল</string>
+    <string name="player_no_subtitles">এই উৎসে এম্বেডেড সাবটাইটেল নেই</string>
+    <string name="player_import_subtitle">এক্সটার্নাল সাবটাইটেল যোগ করুন (.srt / .vtt)</string>
+    <string name="player_subtitle_size">সাবটাইটেল আকার</string>
+    <string name="player_locked">স্ক্রিন লক — আনলক করতে ট্যাপ করুন</string>
+    <string name="player_pip">পিকচার-ইন-পিকচার</string>
+    <string name="player_error_title">প্লেব্যাক ত্রুটি</string>
+    <string name="player_preview_notice">যাচাইকৃত /api/media থেকে MP4 চলছে (সার্ভার বর্তমানে প্রিভিউ ক্লিপ দিচ্ছে)</string>
+    <string name="player_auto_next">পরবর্তী পর্ব</string>
+    <string name="player_fullscreen">ফুলস্ক্রিন পরিবর্তন</string>
+    <string name="player_resume_badge">%1$s থেকে আবার শুরু</string>
+    <string name="player_brightness">উজ্জ্বলতা</string>
+    <string name="player_volume">ভলিউম</string>
+
+    <!-- Part 2: Downloads & File Manager -->
+    <string name="download_status_queued">অপেক্ষমাণ</string>
+    <string name="download_status_preparing">প্রস্তুত হচ্ছে…</string>
+    <string name="download_status_downloading">ডাউনলোড হচ্ছে</string>
+    <string name="download_status_paused">বিরতি</string>
+    <string name="download_status_completed">সম্পন্ন</string>
+    <string name="download_status_failed">ব্যর্থ</string>
+    <string name="download_status_cancelled">বাতিল</string>
+    <string name="download_action_pause">বিরতি</string>
+    <string name="download_action_resume">চালু করুন</string>
+    <string name="download_action_delete">ফাইল মুছুন</string>
+    <string name="download_sort_date">তারিখ</string>
+    <string name="download_sort_name">নাম</string>
+    <string name="download_sort_size">আকার</string>
+    <string name="download_started">ডাউনলোড শুরু হয়েছে</string>
+    <string name="download_duplicate">ইতোমধ্যে ডাউনলোডে সংরক্ষিত</string>
+    <string name="download_api_note">যাচাইকৃত /api/media (Range/206) থেকে MP4 সংরক্ষিত হয়। সার্ভারে /api/download বর্তমানে 503 দিচ্ছে।</string>
+    <string name="download_search_local">ডাউনলোড ফাইল খুঁজুন…</string>
+
+    <!-- Part 2: Permissions & Biometric -->
+    <string name="perm_notif_title">ডাউনলোড নোটিফিকেশন</string>
+    <string name="perm_notif_body">চলমান ডাউনলোডের অগ্রগতি দেখতে নোটিফিকেশন অনুমোদন করুন। না দিলেও ডাউনলোড চলবে।</string>
+    <string name="perm_allow">অনুমোদন দিন</string>
+    <string name="perm_not_now">এখন নয়</string>
+    <string name="perm_denied_note">নোটিফিকেশন বন্ধ থাকায় ডাউনলোড নীরবে চলবে।</string>
+    <string name="security_biometric_button">বায়োমেট্রিক দিয়ে আনলক</string>
+    <string name="help_copy_diagnostics">ডায়াগনস্টিক কপি করুন</string>
+    <string name="help_diagnostics_copied">ডায়াগনস্টিক ক্লিপবোর্ডে কপি হয়েছে</string>
+
+    <!-- Accessibility -->
+    <string name="cd_poster">%1$s-এর পোস্টার</string>
+    <string name="cd_avatar">প্রোফাইল ছবি</string>
+    <string name="cd_search_icon">সার্চ</string>
+    <string name="cd_close">বন্ধ করুন</string>
+</resources>

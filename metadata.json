@@ -1,0 +1,6 @@
+{
+  "name": "FaaBox",
+  "description": "Cinematic movie and series streaming companion with soft 3D liquid-glass design, Bangla & English support, and local-first privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
